@@ -1,6 +1,8 @@
 { config, pkgs, zen-browser, ... }:
 
 {
+  nixpkgs.config.allowUnfree = true;
+
   imports = [
     ./packages.nix
     ./shell.nix

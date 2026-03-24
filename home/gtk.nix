@@ -3,6 +3,7 @@
 {
   gtk = {
     enable = true;
+    gtk4.theme = null;
     theme = {
       name = "Nordic-darker";
       package = pkgs.nordic;
